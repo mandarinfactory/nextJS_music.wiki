@@ -45,13 +45,13 @@
 
 ### 💻 코드
 <details>
-<summary>Header.jsx</summary>
-<img src="https://github.com/mandarinfactory/react_myLocalMap/assets/105625996/df6b0e40-83e7-4fed-a4ce-1bd5eb787751" width="800">
+<summary>detailTracks/index.tsx</summary>
+<img src="https://github.com/mandarinfactory/nextJS_music/assets/105625996/c7133e40-8316-4dce-8dd2-3cf0a9664230" width="800">
 </details>
 
 ## 📷 이미지
 <details>
 <summary>구현 이미지</summary>
 - 카페 메뉴 클릭시
-<img src="https://github.com/mandarinfactory/react_myLocalMap/assets/105625996/b521463e-1218-4c63-8eb4-7f9fb07eb253" width="800">
+<img src="https://github.com/mandarinfactory/nextJS_music/assets/105625996/114d14c5-ac3c-431b-93eb-eb42003e53b5" width="800">
 </details>
