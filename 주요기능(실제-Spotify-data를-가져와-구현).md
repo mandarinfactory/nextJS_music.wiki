@@ -37,7 +37,6 @@
 ## 📷 이미지
 <details>
 <summary>구현 이미지</summary>
-- 카페 메뉴 클릭시
 <img src="https://github.com/mandarinfactory/nextJS_music/assets/105625996/27475691-5d66-49ee-be3a-b2021680ae2c" width="800">
 </details>
 
@@ -52,6 +51,5 @@
 ## 📷 이미지
 <details>
 <summary>구현 이미지</summary>
-- 카페 메뉴 클릭시
 <img src="https://github.com/mandarinfactory/nextJS_music/assets/105625996/114d14c5-ac3c-431b-93eb-eb42003e53b5" width="800">
 </details>
