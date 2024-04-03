@@ -27,11 +27,11 @@
 ### 💻 코드
 <details>
 <summary>searchSelectors.tsx</summary>
-<img src="https://github.com/mandarinfactory/nextJS_music/assets/105625996/325922e3-cb54-4146-9786-ba790cdd2092" width="800">
+<img src="https://github.com/mandarinfactory/nextJS_music/assets/105625996/fd3c6a6b-0b62-46c2-bd5b-ea8328c6fd53" width="800">
 </details>
 <details>
 <summary>NewReleases.tsx</summary>
-<img src="https://github.com/mandarinfactory/nextJS_music/assets/105625996/dad03087-c898-4509-af7a-1f0af7fb4080" width="800">
+<img src="https://github.com/mandarinfactory/nextJS_music/assets/105625996/2f9df86c-35b8-4891-8af8-a2c78d6cdf05" width="800">
 </details>
 
 ## 📷 이미지
